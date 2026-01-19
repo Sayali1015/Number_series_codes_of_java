@@ -1,0 +1,32 @@
+import java.util.Scanner;
+class SecondSmallestNum 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scan = new Scanner(System.in);
+		System.out.println("Enter Number: ");
+		int num = scan.nextInt(); // 123
+		
+		int small= num % 10; 
+		int small2 = 0;
+		num = num / 10;
+		int rem = 0; 
+		while (num != 0)
+		{
+			rem= num %10;
+		
+			if (rem < small)
+			{
+				small2 = small;
+				small = rem;
+			}
+			else if (small2 > rem && small != rem)
+			{
+				small2=rem;
+			}
+			
+			num = num /10;
+		}	
+			System.out.println("The smallest Number is : " + small);
+	}
+}

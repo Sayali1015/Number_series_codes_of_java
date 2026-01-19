@@ -1,0 +1,11 @@
+import java.util.Scanner;
+class Lastdigit {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+		System.out.println("Enter the number: ");
+        int num = scan.nextInt();
+        int res =num % 10;
+        System.out.println("last digit is " + res );
+        }
+    }
+

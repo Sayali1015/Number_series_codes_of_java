@@ -1,0 +1,12 @@
+
+class Lastdigit {
+    public static void main(String[] args) {
+        
+        int num = 1456;
+        int res =num % 10;
+        
+        {
+        System.out.println("last digit is " + res );
+        }
+    }
+}
